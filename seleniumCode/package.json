@@ -1,0 +1,12 @@
+{
+  "name": "selenium-code",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/rahulshettyLoginTest.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.11.0"
+  }
+}
